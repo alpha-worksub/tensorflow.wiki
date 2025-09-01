@@ -6,7 +6,7 @@ Please check here before filing new issues to avoid duplicates.
 ---
 
 ## Issue #5521
-- 
+- [Issue #5521](https://github.com/tensorflow/tensorflow/issues/5521)
 **Description:**  
 Briefly describe the issue here (e.g., error, bug, or unexpected behavior).  
 
